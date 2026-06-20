@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# Builds / Production
+dist/
+build/
+.svelte-kit/
+.next/
+out/
+
+# Env & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+!*.env.example
+
+# Debug / Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Editor / IDE Config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Docker Compose local overrides
+docker-compose.override.yml
